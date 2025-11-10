@@ -1,0 +1,2 @@
+23:45:03 [WARN] (AIChatService) - OPENAI_API_KEY missing; use regex fallback
+23:45:03 [INFO] (AIChatService) - Regex parsed: 200000 грн / 0 міс / ≤ 30,00% / early=false / line=false
