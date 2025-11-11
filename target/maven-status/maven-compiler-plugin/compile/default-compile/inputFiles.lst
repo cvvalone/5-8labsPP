@@ -20,5 +20,6 @@
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/service/OptimizationService.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/service/RepaymentService.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/state/AppState.java
+/Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/util/EmailLogger.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/util/Env.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/util/FileLogger.java

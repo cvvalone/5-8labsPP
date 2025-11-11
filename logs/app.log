@@ -4,3 +4,9 @@
 00:12:49 [INFO] (AIChatService) - Regex parsed: 200000 грн / 36 міс / ≤ 30,00% / early=false / line=false
 00:28:01 [WARN] (AIChatService) - OPENAI_API_KEY missing; use regex fallback
 00:28:01 [INFO] (AIChatService) - Regex parsed: 1000 грн / 0 міс / ≤ 20,00% / early=false / line=false
+10:29:27 [INFO] (AIChatService) - AI parsed: 10000 грн / 312 міс / ≤ 20,00% / early=true / line=false
+11:10:15 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:21)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)

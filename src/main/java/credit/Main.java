@@ -11,12 +11,15 @@ import credit.menu.MenuInvoker;
 import credit.menu.MenuPrinter;
 import credit.service.*;
 import credit.state.AppState;
+import credit.util.FileLogger;
 
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
         AppState state = new AppState();
+        FileLogger.error("New test log", "That's an init log, trying ", new Exception("That's an init log, trying "));
+
 
         AIChatService ai = new AIChatService();
         OfferSearchService offerSearch = new OfferSearchService();
