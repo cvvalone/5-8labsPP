@@ -18,6 +18,8 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         AppState state = new AppState();
+        // ensure DB has initial loan offers
+        new credit.repo.OfferRepository().seedRandomIfEmpty(3000);
         FileLogger.error("New test log", "That's an init log, trying ", new Exception("That's an init log, trying "));
 
 

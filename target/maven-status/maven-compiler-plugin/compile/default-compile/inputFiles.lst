@@ -7,6 +7,7 @@
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/command/ModelRepaymentCommand.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/command/OptimizeRecommendationsCommand.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/command/SearchCreditOffersCommand.java
+/Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/config/HibernateUtil.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/menu/MenuInvoker.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/menu/MenuPrinter.java
 /Users/cvvalone/Downloads/credit-aggregator-ai/src/main/java/credit/model/FlexOptions.java

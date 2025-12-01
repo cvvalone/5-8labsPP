@@ -1,9 +1,14 @@
 
 package credit.model;
 
+import jakarta.persistence.Embeddable;
+
+@Embeddable
 public class FlexOptions {
     public boolean earlyRepayment;
     public boolean lineIncrease;
+
+    public FlexOptions() {}
 
     public FlexOptions(boolean earlyRepayment, boolean lineIncrease) {
         this.earlyRepayment = earlyRepayment;
@@ -12,6 +17,10 @@ public class FlexOptions {
 
     @Override
     public String toString() {
-        return "flex{early=" + earlyRepayment + ", line=" + lineIncrease + "}";
+        return (earlyRepayment || lineIncrease)
+                ? String.format("Гнучкість[дострокове=%s, лінія=%s]",
+                earlyRepayment ? "так" : "ні",
+                lineIncrease ? "так" : "ні")
+                : "Гнучкість[стандарт]";
     }
 }

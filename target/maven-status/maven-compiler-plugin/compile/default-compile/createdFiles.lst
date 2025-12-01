@@ -15,6 +15,7 @@ credit/util/Env.class
 credit/menu/MenuInvoker.class
 credit/state/AppState.class
 credit/util/EmailLogger$1.class
+credit/config/HibernateUtil.class
 credit/command/ChatWithAssistantCommand.class
 credit/service/RepaymentService.class
 credit/command/Command.class

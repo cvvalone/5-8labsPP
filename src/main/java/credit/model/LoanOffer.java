@@ -1,7 +1,13 @@
 
 package credit.model;
 
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "loan_offers")
 public class LoanOffer {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     public int id;
     public String lender;
     public String productName;
@@ -11,6 +17,7 @@ public class LoanOffer {
     public int maxAmount;
     public double annualRatePct;
     public double originationFeePct;
+    @Embedded
     public FlexOptions flex;
 
     public LoanOffer() {}

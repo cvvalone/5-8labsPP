@@ -10,3 +10,64 @@ java.lang.Exception: That's an init log, trying
     at credit.Main.main(Main.java:21)
     at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
     at java.base/java.lang.Thread.run(Thread.java:840)
+11:20:28 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:21)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+11:22:55 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:21)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+11:23:26 [INFO] (AIChatService) - AI parsed: 15000 грн / 36 міс / ≤ 10,00% / early=true / line=false
+12:57:33 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:21)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+12:58:58 [INFO] (AIChatService) - AI parsed: 300000 грн / 12 міс / ≤ 5,00% / early=false / line=false
+19:06:02 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:21)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+22:22:15 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:21)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+22:22:46 [INFO] (AIChatService) - AI parsed: 368000 грн / 36 міс / ≤ 10,00% / early=false / line=false
+22:36:43 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:23)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+22:37:09 [INFO] (AIChatService) - AI parsed: 360000 грн / 12 міс / ≤ 10,00% / early=false / line=false
+22:38:25 [INFO] (AIChatService) - AI parsed: 150000 грн / 24 міс / ≤ 15,00% / early=false / line=false
+22:41:29 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:23)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+22:41:47 [INFO] (AIChatService) - AI parsed: 192000 грн / 12 міс / ≤ 10,00% / early=false / line=false
+22:45:48 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:23)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+09:19:02 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true
+09:22:32 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true
+09:23:29 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true
+09:29:46 [ERROR] (New test log) - That's an init log, trying 
+java.lang.Exception: That's an init log, trying 
+    at credit.Main.main(Main.java:23)
+    at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
+    at java.base/java.lang.Thread.run(Thread.java:840)
+09:30:03 [INFO] (AIChatService) - AI parsed: 7 грн / 0 міс / ≤ 0,00% / early=false / line=false
+09:34:36 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true
+09:37:45 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true
+09:39:30 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true
+09:40:48 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true
+09:42:58 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true
+10:28:32 [INFO] (AIChatService) - AI parsed: 200000 грн / 24 міс / ≤ 20,00% / early=true / line=true

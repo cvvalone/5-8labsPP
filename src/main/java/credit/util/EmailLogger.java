@@ -5,7 +5,7 @@ import jakarta.mail.internet.*;
 
 import java.util.Properties;
 
-public class EmailLogger {
+ class EmailLogger {
 
     // ⚙️ Головний метод — викликається коли виникає критична помилка
     public static void sendCriticalLog(String subject, String messageBody) {

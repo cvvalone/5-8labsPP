@@ -40,7 +40,8 @@ public class FileLogger {
 
     public static void info(String logger, String msg) { write("INFO", logger, msg, null); }
     public static void warn(String logger, String msg) { write("WARN", logger, msg, null); }
-    public static void error(String logger, String msg, Throwable t) { write("ERROR", logger, msg, t);
+    public static void error(String logger, String msg, Throwable t) {
+        write("ERROR", logger, msg, t);
         EmailLogger.sendCriticalLog(logger, msg);
     }
 }
